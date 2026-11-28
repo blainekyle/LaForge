@@ -604,8 +604,7 @@ public static class Program
             Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "bridge", fallbackBridgeFileName)),
             Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "bridge", fallbackBridgeFileName)),
             Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "bridge", fallbackBridgeFileName)),
-            Path.Combine(appDataLaForge, "bridge", fallbackBridgeFileName),
-            Path.Combine(@"c:\ag\APKForge\bridge", fallbackBridgeFileName)
+            Path.Combine(appDataLaForge, "bridge", fallbackBridgeFileName)
         };
 
         foreach (string c in candidates)
